@@ -15,10 +15,10 @@
                  [com.brunobonacci/safely "1.0.0"]
                  [clj-http "3.13.1" :exclusions [riddley]]
                  [com.github.piotr-yuxuan/malli-cli "2.1.2"] ; Configuration value from the command-line
-                 [babashka/process "0.6.25"]
+                 [babashka/process "0.6.26"]
                  [camel-snake-kebab "0.4.3"]
                  [de.ubercode.clostache/clostache "1.4.0"] ; Templating engine Clojure wrapper.
-                 [metosin/malli "0.20.3"]
+                 [metosin/malli "0.20.4"]
                  [io.forward/yaml "1.0.11"] ; No sane person would wilfully accept to write YAML by hand.
                  [caesium "0.15.0"]
                  [metosin/jsonista "1.0.2"]]
