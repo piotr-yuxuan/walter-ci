@@ -13,7 +13,7 @@
                  [leiningen "2.9.6" :upgrade false :exclusions [org.apache.httpcomponents/httpcore]]
                  [leiningen-core "2.9.6" :upgrade false]
                  [com.brunobonacci/safely "1.0.0"]
-                 [clj-http "3.13.1" :exclusions [riddley]]
+                 [clj-http "3.14.0" :exclusions [riddley]]
                  [com.github.piotr-yuxuan/malli-cli "2.1.2"] ; Configuration value from the command-line
                  [babashka/process "0.6.27"]
                  [camel-snake-kebab "0.4.3"]
